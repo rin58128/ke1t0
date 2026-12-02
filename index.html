@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KateCademy</title>
+
+  <!-- Google Fonts：日系圓潤黑體 + 英文手寫點綴字體 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Noto+Sans+TC:wght@400;500;700&family=Quicksand:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- 先載入變數檔，再載入主樣式 -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= 1. 頂部三色拼貼主視覺 ================= -->
+  <header class="hero">
+    <div class="hero-bg-grid" aria-hidden="true">
+      <div class="hero-col bg-yellow"></div>
+      <div class="hero-col bg-peach"></div>
+      <div class="hero-col bg-mint"></div>
+    </div>
+
+    <div class="hero-content">
+      <h1 class="hero-title" id="hero-title">KATECADEMY</h1>
+      <p class="hero-subtitle" id="hero-subtitle">LEARN & EXPLORE</p>
+    </div>
+  </header>
+
+  <!-- ================= 2. 橫向主導覽列 ================= -->
+  <nav class="site-nav" aria-label="主導覽">
+    <ul class="nav-list" id="nav-list">
+      <!-- 由 js/main.js 自動渲染 -->
+    </ul>
+  </nav>
+
+  <main>
+    <!-- ================= 3. 三欄色塊分類區 ================= -->
+    <section class="category-section" id="categories" aria-label="主要學習分類">
+      <div class="category-grid" id="category-grid">
+        <!-- 由 js/main.js 自動渲染 -->
+      </div>
+    </section>
+
+    <!-- ================= 4. 學習三步驟（大留白區） ================= -->
+    <section class="cream-section" id="guide">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">學習指南</h2>
+          <p class="section-en">HOW IT WORKS</p>
+        </div>
+
+        <div class="steps-grid" id="steps-grid">
+          <!-- 由 js/main.js 自動渲染 -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. 學習原則與底部小提醒 ================= -->
+    <section class="cream-section rules-section" id="rules">
+      <div class="container">
+        <div class="rules-header">
+          <span class="rules-kicker">讓學習更有感的小秘訣</span>
+          <h2 class="rules-title">
+            <span class="slash-left" aria-hidden="true"></span>
+            KateCademy 的 4 個原則
+            <span class="slash-right" aria-hidden="true"></span>
+          </h2>
+        </div>
+
+        <ol class="rules-grid" id="rules-grid">
+          <!-- 由 js/main.js 自動渲染 -->
+        </ol>
+
+        <!-- 虛線角重點白框 -->
+        <div class="callout-box" id="callout-box">
+          <!-- 由 js/main.js 自動渲染 -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= 6. 頁尾 ================= -->
+  <footer class="site-footer">
+    <p>© <span id="current-year"></span> KateCademy. All rights reserved.</p>
+  </footer>
+
+  <!-- 輕量提示視窗（點擊尚未設定網址的卡片時顯示） -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 先載入資料檔，再載入主程式 -->
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
