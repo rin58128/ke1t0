@@ -6,7 +6,7 @@
  */
 const SITE_DATA = {
   hero: {
-    title: "KATECADEMY",
+    title: "KateCademy",
     subtitle: "LEARN & EXPLORE"
   },
 
@@ -41,7 +41,8 @@ const SITE_DATA = {
       items: [
         { title: "觀念快問快答", tag: "練習", url: "#" },
         { title: "情境應用挑戰題", tag: "測驗", url: "#" },
-        { title: "常見迷思診斷", tag: "檢核", url: "#" }
+        { title: "常見迷思診斷", tag: "檢核", url: "#" },
+        { title: "上課測驗網站", tag: "課堂", url: "https://rin58128ntpcedu.github.io/quiz/" }
       ]
     },
     {
