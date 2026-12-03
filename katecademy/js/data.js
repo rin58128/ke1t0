@@ -53,7 +53,7 @@ const SITE_DATA = {
       items: [
         { title: "股票理財模擬器", tag: "股票", url: "https://rin58128ntpcedu.github.io/class/tools/stock/" },
         { title: "被遺忘的童年", tag: "兒童權利", url: "https://rin58128ntpcedu.github.io/class/tools/childrens_rights/time_echoes_rpg.html" },
-        { title: "課堂小工具箱", tag: "工具", url: "#" }
+        { title: "看不懂的世界", tag: "教育普及", url: "https://rin58128ntpcedu.github.io/class/tools/education/illiteracy_experience.html" }
       ]
     }
   ],
