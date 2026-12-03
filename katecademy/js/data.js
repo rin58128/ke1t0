@@ -27,7 +27,7 @@ const SITE_DATA = {
       title: "教材",
       desc: "系統整理的核心講義、圖解筆記與補充資源",
       items: [
-        { title: "概念圖解講義", tag: "PDF", url: "#" },
+        { title: "Padlet of KateCademy", tag: "Padlet", url: "https://padlet.com/KatieFish912/katecademy-_-s0256xgf9moxs0hfqizv" },
         { title: "生活情境案例整理", tag: "筆記", url: "#" },
         { title: "單元重點預習單", tag: "講義", url: "#" }
       ]
@@ -39,10 +39,9 @@ const SITE_DATA = {
       title: "測驗",
       desc: "不考死背，用情境題確認自己真的搞懂了沒",
       items: [
-        { title: "觀念快問快答", tag: "練習", url: "#" },
-        { title: "情境應用挑戰題", tag: "測驗", url: "#" },
-        { title: "常見迷思診斷", tag: "檢核", url: "#" },
-        { title: "上課測驗網站", tag: "課堂", url: "https://rin58128ntpcedu.github.io/quiz/" }
+        { title: "課堂測驗用入口站", tag: "測驗", url: "https://rin58128ntpcedu.github.io/class/quiz/" },
+        { title: "理財素養闖關挑戰", tag: "六上 UNIT 1", url: "https://rin58128ntpcedu.github.io/class/tools/finance/" },
+        { title: "常見迷思診斷", tag: "檢核", url: "#" }
       ]
     },
     {
@@ -52,8 +51,8 @@ const SITE_DATA = {
       title: "互動",
       desc: "直接在瀏覽器操作的互動小遊戲與課堂工具",
       items: [
-        { title: "互動探索小遊戲", tag: "Web App", url: "#" },
-        { title: "步驟拆解模擬器", tag: "互動", url: "#" },
+        { title: "股票理財模擬器", tag: "股票", url: "https://rin58128ntpcedu.github.io/class/tools/stock/" },
+        { title: "被遺忘的童年", tag: "兒童權利", url: "https://rin58128ntpcedu.github.io/class/tools/childrens_rights/time_echoes_rpg.html" },
         { title: "課堂小工具箱", tag: "工具", url: "#" }
       ]
     }
