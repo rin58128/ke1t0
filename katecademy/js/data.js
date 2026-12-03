@@ -28,7 +28,7 @@ const SITE_DATA = {
       desc: "系統整理的核心講義、圖解筆記與補充資源",
       items: [
         { title: "Padlet of KateCademy", tag: "Padlet", url: "https://padlet.com/KatieFish912/katecademy-_-s0256xgf9moxs0hfqizv" },
-        { title: "生活情境案例整理", tag: "筆記", url: "#" },
+        { title: "抽獎機", tag: "集章", url: "https://katecademy.github.io/point_gacha/" },
         { title: "單元重點預習單", tag: "講義", url: "#" }
       ]
     },
