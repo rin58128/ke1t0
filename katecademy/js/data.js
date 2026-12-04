@@ -49,9 +49,10 @@ const SITE_DATA = {
       colorClass: "bg-blue",
       tag: "動手玩中學",
       title: "互動",
-      desc: "直接在瀏覽器操作的互動小遊戲與課堂工具",
+      desc: `小遊戲．課堂工具．模擬體驗
+      可直接用瀏覽器開啟`,
       items: [
-        { title: "股票理財模擬器", tag: "股票", url: "https://rin58128ntpcedu.github.io/class/tools/stock/" },
+        { title: "股票理財模擬器", tag: "理財體驗", url: "https://rin58128ntpcedu.github.io/class/tools/stock/" },
         { title: "被遺忘的童年", tag: "兒童權利", url: "https://rin58128ntpcedu.github.io/class/tools/childrens_rights/time_echoes_rpg.html" },
         { title: "看不懂的世界", tag: "教育普及", url: "https://rin58128ntpcedu.github.io/class/tools/education/illiteracy_experience.html" }
       ]
