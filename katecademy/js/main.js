@@ -133,3 +133,44 @@ function showToast(message) {
     toast.classList.remove("show");
   }, 2400);
 }
+
+
+// 📌 擴建計劃便利貼
+document.addEventListener('DOMContentLoaded', () => {
+  const viewEl = document.getElementById('kateNoteView');
+  const editEl = document.getElementById('kateNoteEdit');
+  const btnEl = document.getElementById('kateNoteBtn');
+  const hintEl = document.getElementById('kateNoteHint');
+
+  // 若其他頁面共用這支 JS 但沒放便利貼，就直接略過不報錯
+  if (!viewEl || !editEl || !btnEl || !hintEl) return;
+
+  const NOTE_KEY = 'kate_personal_sticky_note_v1';
+  const DEFAULT_NOTE = `【網站擴建清單】\n1. 題庫趕快審一審\n2. 製作「三種主要降水類型」互動小動畫\n3. 建立固定的平時作業與評分系統\n4. 準備「訪談＋自省型」備用學習單（供代課老師使用）`;
+
+  let isEditingNote = false;
+
+  const savedNote = localStorage.getItem(NOTE_KEY) || DEFAULT_NOTE;
+  viewEl.textContent = savedNote;
+  editEl.value = savedNote;
+
+  btnEl.addEventListener('click', () => {
+    if (!isEditingNote) {
+      isEditingNote = true;
+      viewEl.style.display = 'none';
+      editEl.style.display = 'block';
+      editEl.focus();
+      btnEl.textContent = '💾 儲存';
+    } else {
+      const newText = editEl.value.trim() || '（目前沒有筆記）';
+      localStorage.setItem(NOTE_KEY, newText);
+      viewEl.textContent = newText;
+      isEditingNote = false;
+      editEl.style.display = 'none';
+      viewEl.style.display = 'block';
+      btnEl.textContent = '✏️ 編輯';
+      const timeStr = new Date().toLocaleTimeString('zh-TW', { hour: '2-digit', minute: '2-digit' });
+      hintEl.textContent = `已儲存（${timeStr}）`;
+    }
+  });
+});
