@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-
+  
   <!-- ================= 1. 頂部三色拼貼主視覺 ================= -->
   <header class="hero">
     <div class="hero-bg-grid" aria-hidden="true">
@@ -32,6 +32,17 @@
       <p class="hero-subtitle" id="hero-subtitle">LEARN & EXPLORE</p>
     </div>
   </header>
+
+  <!-- 📌 擴建計劃便利貼 -->
+<div class="kate-note-card">
+  <div class="kate-note-header">
+    <span class="kate-note-title">📌 網站擴建計劃</span>
+    <button id="kateNoteBtn" class="kate-note-btn" type="button">✏️ 編輯</button>
+  </div>
+  <div id="kateNoteView" class="kate-note-view"></div>
+  <textarea id="kateNoteEdit" class="kate-note-edit"></textarea>
+  <div id="kateNoteHint" class="kate-note-hint">儲存在本機瀏覽器</div>
+</div>
 
   <!-- ================= 2. 橫向主導覽列 ================= -->
   <nav class="site-nav" aria-label="主導覽">
