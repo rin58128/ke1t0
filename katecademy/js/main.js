@@ -135,7 +135,7 @@ function showToast(message) {
 }
 
 
-// 📌 擴建計劃便利貼
+// 📌 頁首便利貼
 document.addEventListener('DOMContentLoaded', () => {
   const viewEl = document.getElementById('kateNoteView');
   const editEl = document.getElementById('kateNoteEdit');
