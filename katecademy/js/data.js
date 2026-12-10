@@ -29,7 +29,8 @@ const SITE_DATA = {
       items: [
         { title: "Padlet of KateCademy", tag: "Padlet", url: "https://padlet.com/KatieFish912/katecademy-_-s0256xgf9moxs0hfqizv" },
         { title: "抽獎機", tag: "集章", url: "https://katecademy.github.io/point_gacha/" },
-        { title: "單元重點預習單", tag: "講義", url: "#" }
+        { title: "社會規範", tag: "公民．六上 UNIT 4", url: "https://rin58128ntpcedu.github.io/class/slides/1156401.html" },
+        { title: "三種降水類型", tag: "地理", url: "https://rin58128ntpcedu.github.io/class/tools/GEO/precipitation_types.html" }
       ]
     },
     {
