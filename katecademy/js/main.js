@@ -146,7 +146,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (!viewEl || !editEl || !btnEl || !hintEl) return;
 
   const NOTE_KEY = 'kate_personal_sticky_note_v1';
-  const DEFAULT_NOTE = `【網站擴建清單】\n1. 題庫趕快審一審\n2. 製作「三種主要降水類型」互動小動畫\n3. 建立固定的平時作業與評分系統\n4. 準備「訪談＋自省型」備用學習單（供代課老師使用）`;
+  const DEFAULT_NOTE = `這裡啥米都沒有＞(ˊ︶ˋ)＜`;
 
   let isEditingNote = false;
 
